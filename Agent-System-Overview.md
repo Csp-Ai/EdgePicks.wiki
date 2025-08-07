@@ -34,3 +34,13 @@ Each agent emits events during a run:
   weightedScore: number;
   durationMs: number;
 }
+These events are streamed back to the frontend for live rendering and leaderboard updates.
+
+📁 Source Files
+lib/flow/runFlow.ts — main flow runner
+
+pages/api/run-agents.ts — streaming prediction endpoint
+
+components/AgentNodeGraph.tsx — real-time agent graph renderer
+
+components/AgentLeaderboardPanel.tsx — ranks agent performance by session
